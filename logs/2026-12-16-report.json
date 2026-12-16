@@ -1,7 +1,7 @@
 {
   "run_date": "2026-12-16",
-  "started_at": "2026-12-16T03:21:39+0800",
-  "finished_at": "2026-12-16T03:26:14+0800",
+  "started_at": "2026-12-16T19:38:39+0800",
+  "finished_at": "2026-12-16T19:42:47+0800",
   "terms": [
     {
       "source": "工商時報",
@@ -376,7 +376,7 @@
     {
       "source": "工商時報",
       "term": "長照",
-      "found": 1,
+      "found": 2,
       "error": null,
       "notes": [
         "由「Bing 新聞搜尋」取得連結"
@@ -596,13 +596,13 @@
     {
       "source": "經濟日報",
       "term": "五大開放政策",
-      "found": 0,
+      "found": 1,
       "error": null,
       "notes": [
         "經濟日報搜尋頁失敗：[文章已下架（404）] HTTP 404",
         "udn 搜尋 API無結果",
         "經濟日報 RSS無結果",
-        "Bing 新聞搜尋無結果"
+        "由「Bing 新聞搜尋」取得連結"
       ]
     },
     {
@@ -794,216 +794,76 @@
   ],
   "new_pending": [
     {
-      "url": "https://www.ctee.com.tw/news/20261216700095-439901",
-      "title": "台灣亞資中心新契機 資誠：科技島邁向資本島",
+      "url": "https://www.ctee.com.tw/news/20261216700734-430301",
+      "title": "《金融》國泰世華銀CUBE卡 明年上半年聚焦旅宿、餐飲等體驗",
       "source": "工商時報",
       "date": "2026-12-16",
-      "term": "亞洲資產管理中心",
-      "suggestions": [
-        {
-          "topic": "亞洲資產管理中心",
-          "subcategory": "政策與法規",
-          "reason": "命中關鍵字「亞資中心」（標題）；子分類依據「金管會」「政策」"
-        },
-        {
-          "topic": "全齡金融",
-          "subcategory": "政策與法規",
-          "reason": "命中關鍵字「高齡化」（摘要）；子分類依據「金管會」「政策」"
-        }
-      ]
-    },
-    {
-      "url": "https://www.ctee.com.tw/news/20261215701593-431201",
-      "title": "搶攻亞資中心兆元商機 第一銀行與第一金人壽強強聯手",
-      "source": "工商時報",
-      "date": "2026-12-15",
-      "term": "亞洲資產管理中心",
-      "suggestions": [
-        {
-          "topic": "亞洲資產管理中心",
-          "subcategory": "同業動態",
-          "reason": "命中關鍵字「亞洲資產管理中心」（標籤）；子分類依據「銀行」"
-        }
-      ]
-    },
-    {
-      "url": "https://www.ctee.com.tw/news/20261215701365-430301",
-      "title": "《金融》金融申訴前3季逾1.1萬件 評議中心強化權益保障",
-      "source": "工商時報",
-      "date": "2026-12-15",
       "term": "金融大回饋",
       "suggestions": []
     },
     {
-      "url": "https://www.ctee.com.tw/news/20261215700201-439901",
-      "title": "臺南8年吸金4,358億元",
+      "url": "https://www.ctee.com.tw/news/20261216701547-431401",
+      "title": "高雄車站大都更拍板！90公頃重塑城市核心 楠梓園區東路東延過關",
       "source": "工商時報",
-      "date": "2026-12-15",
-      "term": "台南專區",
+      "date": "2026-12-16",
+      "term": "高雄亞洲新灣區",
       "suggestions": []
     },
     {
-      "url": "https://www.ctee.com.tw/news/20261215701951-430301",
-      "title": "家族辦公室顧問鬆綁出專區 銀行高資產財管戰火開打",
+      "url": "https://www.ctee.com.tw/news/20261216701875-430304",
+      "title": "凱基銀行推出首檔未具證基金 布局全球私募",
       "source": "工商時報",
-      "date": "2026-12-15",
-      "term": "家族辦公室",
+      "date": "2026-12-16",
+      "term": "資產管理規模",
       "suggestions": [
         {
           "topic": "亞洲資產管理中心",
-          "subcategory": "政策與法規",
-          "reason": "命中關鍵字「家族辦公室」（標籤）；子分類依據「鬆綁」"
-        },
-        {
-          "topic": "全齡金融",
-          "subcategory": "政策與法規",
-          "reason": "命中關鍵字「全齡金融」（標籤）；子分類依據「鬆綁」"
+          "subcategory": "商品與業務",
+          "reason": "命中關鍵字「亞洲資產管理中心」「高雄專區」「私人銀行」（摘要）；子分類依據「商品」「推出」「基金」"
         }
       ]
     },
     {
-      "url": "https://www.ctee.com.tw/news/20261215701325-430301",
-      "title": "《ESG》中華電攜手供應鏈拚淨零 首度導入AI強化ESG風險管理",
+      "url": "https://www.ctee.com.tw/news/20261216702019-430503",
+      "title": "私銀客戶限定 凱基銀聯手開發資本 推首檔未具證基金",
       "source": "工商時報",
-      "date": "2026-12-15",
-      "term": "ESG金融",
-      "suggestions": []
+      "date": "2026-12-16",
+      "term": "私人銀行",
+      "suggestions": [
+        {
+          "topic": "亞洲資產管理中心",
+          "subcategory": "商品與業務",
+          "reason": "命中關鍵字「亞洲資產管理中心」「高雄專區」「私人銀行」（摘要）；子分類依據「商品」「業務」「推出」"
+        }
+      ]
     },
     {
-      "url": "https://www.ctee.com.tw/news/20261215701791-430301",
-      "title": "金管會與美國證管會共同舉辦「SEC區域交流訓練計畫」 聚焦投資人保護、AI資訊揭露",
+      "url": "https://www.ctee.com.tw/news/20261216700622-430301",
+      "title": "《金融》國銀總經理會議 金管會聚焦5大議題",
       "source": "工商時報",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "term": "金管會",
-      "suggestions": []
+      "suggestions": [
+        {
+          "topic": "全齡金融",
+          "subcategory": "政策與法規",
+          "reason": "命中關鍵字「全齡金融」（摘要）；子分類依據「金管會」"
+        }
+      ]
     },
     {
-      "url": "https://www.ctee.com.tw/news/20261215701919-430301",
-      "title": "長榮內線交易案再延燒…金管會：證交所緊盯異常交易、配合司法調查",
+      "url": "https://www.ctee.com.tw/news/20261216700872-430701",
+      "title": "《國際金融》銀行股狂殺！歐股重挫逾1% 連4跌、創3周新低",
       "source": "工商時報",
-      "date": "2026-12-15",
-      "term": "金管會",
-      "suggestions": []
-    },
-    {
-      "url": "https://www.ctee.com.tw/news/20261215701927-430701",
-      "title": "《國際金融》科技、銀行股走弱 歐股早盤跌0.2%",
-      "source": "工商時報",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "term": "銀行局",
       "suggestions": []
     },
     {
-      "url": "https://www.ctee.com.tw/news/20261215700121-439901",
-      "title": "國產署釋土地 攻綠能、長照",
-      "source": "工商時報",
-      "date": "2026-12-15",
-      "term": "長照",
-      "suggestions": [
-        {
-          "topic": "全齡金融",
-          "subcategory": "政策與法規",
-          "reason": "命中關鍵字「長照」（標籤）；子分類依據「政策」"
-        }
-      ]
-    },
-    {
-      "url": "https://www.ctee.com.tw/news/20261215701152-430201",
-      "title": "《數雲端》永悅健康-創攜電通啟動聯播網 布局Total Health商機",
-      "source": "工商時報",
-      "date": "2026-12-15",
-      "term": "健康事業",
-      "suggestions": []
-    },
-    {
-      "url": "https://www.ctee.com.tw/news/20261215701906-431204",
-      "title": "永悅健康攜手電通 啟動健康媒體聯播網 搶攻全方位健康商機",
-      "source": "工商時報",
-      "date": "2026-12-15",
-      "term": "健康事業",
-      "suggestions": []
-    },
-    {
-      "url": "https://money.udn.com/money/story/7307/9941765",
-      "title": "台灣要提升亞資中心國際競爭力 資誠：制度與稅制改革是關鍵",
+      "url": "https://money.udn.com/money/story/5607/9943615",
+      "title": "TISA 2.0新制啟動 富邦投信首推 AI 多重資產基金布局",
       "source": "經濟日報",
-      "date": "2026-12-15",
-      "term": "亞資中心",
-      "suggestions": [
-        {
-          "topic": "亞洲資產管理中心",
-          "subcategory": "政策與法規",
-          "reason": "命中關鍵字「亞資中心」（標題）；子分類依據「政策」"
-        },
-        {
-          "topic": "國際級資本市場",
-          "subcategory": "政策與法規",
-          "reason": "命中關鍵字「ETF」（摘要）；子分類依據「政策」"
-        }
-      ]
-    },
-    {
-      "url": "https://money.udn.com/money/story/5613/9939912",
-      "title": "亞資中心兩大業務撐盤 前十月整體管理資產增加近10兆元",
-      "source": "經濟日報",
-      "date": "2026-12-15",
-      "term": "亞資中心",
-      "suggestions": [
-        {
-          "topic": "亞洲資產管理中心",
-          "subcategory": "商品與業務",
-          "reason": "命中關鍵字「亞資中心」（標題）；子分類依據「業務」"
-        },
-        {
-          "topic": "國際級資本市場",
-          "subcategory": "商品與業務",
-          "reason": "命中關鍵字「ETF」（標籤）；子分類依據「業務」"
-        }
-      ]
-    },
-    {
-      "url": "https://money.udn.com/money/story/5613/9941967",
-      "title": "國銀總經理會議　金管會聚焦誠信文化、全齡金融5議題",
-      "source": "經濟日報",
-      "date": "2026-12-15",
-      "term": "全齡金融",
-      "suggestions": [
-        {
-          "topic": "全齡金融",
-          "subcategory": "政策與法規",
-          "reason": "命中關鍵字「全齡金融」（標題）；子分類依據「金管會」"
-        }
-      ]
-    },
-    {
-      "url": "https://money.udn.com/money/story/5648/9940047",
-      "title": "金融大回饋論壇23日登場／南山人壽永續健康長陳維新：雙軌推動保障普及",
-      "source": "經濟日報",
-      "date": "2026-12-15",
-      "term": "金融大回饋",
-      "suggestions": [
-        {
-          "topic": "全齡金融",
-          "subcategory": "同業動態",
-          "reason": "命中關鍵字「長照」（標籤）；子分類依據「業者」"
-        },
-        {
-          "topic": "信任金融",
-          "subcategory": "同業動態",
-          "reason": "命中關鍵字「信任金融」（摘要）；子分類依據「銀行」「業者」"
-        },
-        {
-          "topic": "金融大回饋",
-          "subcategory": "同業動態",
-          "reason": "命中關鍵字「金融大回饋」（標題）；子分類依據「銀行」「業者」"
-        }
-      ]
-    },
-    {
-      "url": "https://money.udn.com/money/story/5636/9940415",
-      "title": "迎戰2027年TISA 2.0新制　富邦投信推6檔TISA級別基金搶攻退休潮",
-      "source": "經濟日報",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "term": "TISA",
       "suggestions": [
         {
@@ -1014,70 +874,74 @@
       ]
     },
     {
-      "url": "https://money.udn.com/money/story/5613/9942255",
-      "title": "金管會盯銀行四大風控缺口 市場關注網銀盜轉案責任歸屬",
+      "url": "https://money.udn.com/money/story/5636/9944293",
+      "title": "凱基銀行深化私人銀行業務 拓展高資產客戶專屬選擇",
+      "source": "經濟日報",
+      "date": "2026-12-16",
+      "term": "私人銀行",
+      "suggestions": [
+        {
+          "topic": "亞洲資產管理中心",
+          "subcategory": "商品與業務",
+          "reason": "命中關鍵字「私人銀行」（標題）；子分類依據「業務」"
+        }
+      ]
+    },
+    {
+      "url": "https://money.udn.com/money/story/5613/9944299",
+      "title": "凱基銀行深化私人銀行業務 推出首檔未具證基金",
+      "source": "經濟日報",
+      "date": "2026-12-16",
+      "term": "私人銀行",
+      "suggestions": [
+        {
+          "topic": "亞洲資產管理中心",
+          "subcategory": "商品與業務",
+          "reason": "命中關鍵字「私人銀行」（標題）；子分類依據「業務」「推出」「基金」"
+        }
+      ]
+    },
+    {
+      "url": "https://money.udn.com/money/story/7307/9944448",
+      "title": "對抗免費短劇App造成民眾存款被盜轉 金管會與數發部建議做這些事",
       "source": "經濟日報",
       "date": "2026-12-16",
       "term": "金管會",
       "suggestions": []
     },
     {
-      "url": "https://money.udn.com/money/story/5613/9942224",
-      "title": "網銀盜轉誰該賠？金管會召集國銀總座 揭九件評議案警訊",
+      "url": "https://money.udn.com/money/story/5613/9944408",
+      "title": "金管會與數發部示警：勿信來路不明APP　避免手機遭遠端盜轉",
       "source": "經濟日報",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "term": "金管會",
       "suggestions": []
     },
     {
-      "url": "https://money.udn.com/money/story/5613/9942190",
-      "title": "投資人快查！4億元賠償金等人領 金管會出招「錢找人」",
+      "url": "https://money.udn.com/money/story/7307/9944341",
+      "title": "這種免費 App 別點！ 數發部攜手金管會教戰防範手機遠端盜轉",
       "source": "經濟日報",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "term": "金管會",
       "suggestions": []
     },
     {
-      "url": "https://money.udn.com/money/story/5613/9942112",
-      "title": "投保中心逾4億賠償款無人領　金管會：接獲通知可儘速領取",
+      "url": "https://money.udn.com/money/story/5618/9944354",
+      "title": "凱基銀搶攻高資產商機　首推境外基金布局全球私募市場",
       "source": "經濟日報",
-      "date": "2026-12-15",
-      "term": "金管會",
-      "suggestions": []
-    },
-    {
-      "url": "https://money.udn.com/money/story/5613/9941897",
-      "title": "長榮集團再傳內線交易爭議 金管會說話了",
-      "source": "經濟日報",
-      "date": "2026-12-15",
-      "term": "金管會",
-      "suggestions": []
-    },
-    {
-      "url": "https://money.udn.com/money/story/5612/9941868",
-      "title": "長榮集團張國華涉內線交易　金管會：配合檢調司法單位調查",
-      "source": "經濟日報",
-      "date": "2026-12-15",
-      "term": "金管會",
-      "suggestions": []
-    },
-    {
-      "url": "https://money.udn.com/money/story/123828/9942171",
-      "title": "Bybit CEO Ben Zhou在阿布扎比金融周上，就穩定幣的可用性、監管優勢以及AI發表看法",
-      "source": "經濟日報",
-      "date": "2026-12-15",
-      "term": "穩定幣",
+      "date": "2026-12-16",
+      "term": "私募",
       "suggestions": [
         {
-          "topic": "三軌金融",
+          "topic": "亞洲資產管理中心",
           "subcategory": "商品與業務",
-          "reason": "命中關鍵字「穩定幣」（標籤）；子分類依據「平台」"
+          "reason": "命中關鍵字「亞洲資產管理中心」「高雄專區」「私人銀行」（摘要）；子分類依據「業務」「推出」「基金」"
         }
       ]
     }
   ],
   "auto_added": [],
-  "duplicates": 297,
+  "duplicates": 310,
   "out_of_window": 1,
   "gone": 0,
   "skipped_seen": 234,
